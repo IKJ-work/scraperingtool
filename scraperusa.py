@@ -2,12 +2,14 @@
 """USA Google Maps business scraper with a localhost web interface.
 
 Install:
-    pip install flask playwright pandas openpyxl
+    pip install -r requirements-usa.txt
     playwright install chromium
 
 Run:
     python3 scraperusa.py
     Open http://127.0.0.1:5000
+
+Windows users can run run_usa_scraper_windows.bat instead.
 """
 
 import asyncio
