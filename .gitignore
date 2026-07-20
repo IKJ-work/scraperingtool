@@ -20,3 +20,6 @@ dist/
 
 .DS_Store
 *.log
+
+# Local scraper output and saved progress
+usa_scraper_data/
